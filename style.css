@@ -1,0 +1,107 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    line-height:1.6;
+}
+
+header{
+    background:#222;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 50px;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+}
+
+.hero{
+    background:#4a90e2;
+    color:white;
+    text-align:center;
+    padding:100px 20px;
+}
+
+.hero h1{
+    font-size:48px;
+}
+
+.about{
+    display:flex;
+    align-items:center;
+    padding:50px;
+    gap:30px;
+}
+
+.about img{
+    width:250px;
+    border-radius:10px;
+}
+
+.skills,
+.projects,
+.resume,
+.contact{
+    padding:50px;
+    text-align:center;
+}
+
+.skills ul{
+    list-style:none;
+}
+
+.skills li{
+    display:inline-block;
+    background:#4a90e2;
+    color:white;
+    padding:10px 20px;
+    margin:10px;
+    border-radius:5px;
+}
+
+.project-card{
+    background:#f4f4f4;
+    padding:20px;
+    margin:15px auto;
+    width:60%;
+    border-radius:8px;
+}
+
+.btn{
+    display:inline-block;
+    background:#4a90e2;
+    color:white;
+    padding:12px 25px;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:20px;
+}
